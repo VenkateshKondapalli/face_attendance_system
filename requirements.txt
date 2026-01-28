@@ -1,0 +1,56 @@
+# Face Attendance System - Python Dependencies
+# IMPORTANT: Install in the order shown below to avoid compatibility issues
+
+# NumPy - MUST be version 1.x (NumPy 2.x is incompatible with dlib)
+numpy==1.26.4
+
+# Computer Vision
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+
+# Image Processing
+pillow==10.0.0
+
+# Face Recognition (install AFTER numpy and dlib)
+# Note: face_recognition will try to install dlib as dependency, but we install it separately
+face-recognition==1.3.0
+
+# Database
+# SQLite is included with Python, no separate installation needed
+
+# Optional: Anti-spoofing features
+# Download shape_predictor_68_face_landmarks.dat from:
+# http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
+# Place in models/ directory
+
+# Additional utilities
+scipy
+
+# DLIB INSTALLATION NOTES:
+# ------------------------
+# DO NOT use: dlib==19.22.99 (will try to compile from source and fail on Windows)
+# 
+# Instead, use ONE of these methods:
+#
+# Method 1 (RECOMMENDED for Windows):
+#   pip install dlib-binary
+#
+# Method 2 (If you have the wheel file):
+#   pip install dlib-19.22.99-cp310-cp310-win_amd64.whl
+#
+# Method 3 (Linux/Mac or if you have Visual Studio C++ on Windows):
+#   pip install cmake
+#   pip install dlib
+#
+# After dlib is installed, then install face-recognition
+
+# CMAKE NOTES:
+# -----------
+# Only needed if building dlib from source
+# cmake==3.27.2
+
+# INSTALLATION ORDER:
+# ------------------
+# 1. pip install numpy==1.26.4
+# 2. pip install dlib-binary  (or use wheel file)
+# 3. pip install -r requirements.txt

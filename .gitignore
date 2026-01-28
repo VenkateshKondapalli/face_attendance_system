@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+
+# Project Data (Optional: ignore local database and photos)
+data/faces/*
+data/encodings/*.pkl
+data/attendance.db
+
+# VS Code settings
+.vscode/
